@@ -1,0 +1,8 @@
+.vscode/
+bin/
+obj/
+*.res
+*.mp3
+*.wav
+*.txt
+*.bin
